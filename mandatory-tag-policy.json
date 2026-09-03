@@ -1,0 +1,94 @@
+{
+  "tags": {
+    "Environment": {
+      "tag_key": {
+        "@@assign": "Environment"
+      },
+      "tag_value": {
+        "@@assign": [
+          "Development",
+          "Staging",
+          "Production"
+        ]
+      },
+      "enforced_for": {
+        "@@assign": [
+          "acm:certificate",
+          "autoscaling:autoscalinggroup",
+          "cloudformation:stack",
+          "codebuild:project",
+          "dynamodb:table",
+          "ec2:customer-gateway",
+          "ec2:instance",
+          "ec2:internet-gateway",
+          "ec2:network-acl",
+          "ec2:network-interface",
+          "ec2:route-table",
+          "ec2:security-group",
+          "ec2:subnet",
+          "ec2:volume",
+          "ec2:vpc",
+          "ec2:vpn-connection",
+          "ec2:vpn-gateway",
+          "elasticloadbalancing:loadbalancer",
+          "rds:db",
+          "rds:secgrp",
+          "rds:snapshot",
+          "rds:subgrp",
+          "rds:es",
+          "redshift:cluster",
+          "redshift:parametergroup",
+          "redshift:securitygroup",
+          "redshift:snapshot",
+          "redshift:subnetgroup",
+          "s3:bucket"
+        ]
+      }
+    },
+    "Organisation": {
+      "tag_key": {
+        "@@assign": "Organisation"
+      },
+      "tag_value": {
+        "@@assign": [
+          "Army",
+          "Navy",
+          "RAF"
+        ]
+      },
+      "enforced_for": {
+        "@@assign": [
+          "acm:certificate",
+          "autoscaling:autoscalinggroup",
+          "cloudformation:stack",
+          "codebuild:project",
+          "dynamodb:table",
+          "ec2:customer-gateway",
+          "ec2:instance",
+          "ec2:internet-gateway",
+          "ec2:network-acl",
+          "ec2:network-interface",
+          "ec2:route-table",
+          "ec2:security-group",
+          "ec2:subnet",
+          "ec2:volume",
+          "ec2:vpc",
+          "ec2:vpn-connection",
+          "ec2:vpn-gateway",
+          "elasticloadbalancing:loadbalancer",
+          "rds:db",
+          "rds:secgrp",
+          "rds:snapshot",
+          "rds:subgrp",
+          "rds:es",
+          "redshift:cluster",
+          "redshift:parametergroup",
+          "redshift:securitygroup",
+          "redshift:snapshot",
+          "redshift:subnetgroup",
+          "s3:bucket"
+        ]
+      }
+    }
+  }
+}
