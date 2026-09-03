@@ -1,0 +1,3 @@
+Remove tags from the org-tag-policy.json file.
+Move UIN and DataClassification to the mandatory-tag-policy file matching the organsisation tag.
+Add the UIN and DC tags to the security config.json as tag 3 and 4.
